@@ -1,0 +1,23 @@
+
+
+
+
+.signup-form {
+  width: 50%;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background-image: url('avia.jpg'); /* Add this line */
+  background-size: cover; /* Add this line */
+  background-position: center; /* Add this line */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-image: url('avia.jpg'); 
+  background-size: cover; 
+  background-position: center;
+  background-color: #f9f9f9;
+}

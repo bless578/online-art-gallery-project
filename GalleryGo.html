@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GalleryGo</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-size: cover;
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('mainpage.jpg');
+      height: 100vh;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    .welcome-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: #fff;
+      text-align: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .welcome-text h1 {
+      font-size: 60px;
+    }
+    .welcome-text p {
+      font-size: 20px;
+    }
+    /* Button styles */
+    .button {
+      background-color: #3b1119;
+      color: #f9f8f8d7;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .button:hover {
+      background-color: #0c3c0e;
+    }
+    /* Additional styles */
+    .social-links {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      color: #fff;
+    }
+    .social-links a {
+      margin-right: 20px;
+      text-decoration: none;
+      color: #fff;
+    }
+    .social-links a:hover {
+      color: #ccc;
+    }
+    .copyright {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      color: #fff;
+    }
+    /* New features */
+    .newsletter-signup {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background-color: #5c4141;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+      color: #fff;
+    }
+    .newsletter-signup:hover {
+      background-color: #0c3c0e;
+    }
+    .featured-artwork {
+      position: absolute;
+      top: 20px;
+      right: 20.px;
+      transform: none;
+      color: #fff;
+      border: 1px solid #282020;
+      border-radius: 3px;
+      padding: 8px; /* Added padding */
+  background-color: rgba(0, 0, 0, 0.5); /* Added background color */
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.5); /* Added box shadow */
+
+    }
+    .featured-artwork img {
+      width: 250px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    
+   
+  </style>
+</head>
+<body>
+  <div class="welcome-text">
+    <h1>Welcome To GalleryGo</h1>
+    <p><b>Explore and discover amazing artworks from talented artists.</b></p>
+    <a href="gallery.html" class="button"><b><i>ENTER GALLERY</i></b></a>
+  </div>
+  
+  <!-- Copyright -->
+  <div class="copyright">
+    &copy; 2024 GalleryGo. All rights reserved.
+  </div>
+  <!-- Newsletter signup -->
+  <a href="newsletter.html" class="newsletter-signup">Sign up for our newsletter!</a>
+  
+   <!-- Featured artwork -->
+   <div class="featured-artwork">
+    <p><b> <c>FEATURED</c> </b></p>
+    <div class="slideshow-container">
+      <div class="mySlides fade">
+        <img src="anowo.jpg" alt="Featured Artwork 1">
+      </div>
+      <div class="mySlides fade">
+        <img src="munch004.jpg" alt="Featured Artwork 2">
+      </div>
+      <div class="mySlides fade">
+        <img src="windychild.jpg" alt="Featured Artwork 3">
+      </div>
+    </div>
+    <p><b>Check out our featured-artwork!</b></p>
+  </div>
+
+  <script>
+    var slideIndex = 0;
+    showSlides();
+
+    function showSlides() {
+      var i;
+      var slides = document.getElementsByClassName("mySlides");
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) {slideIndex = 1}
+      slides[slideIndex-1].style.display = "block";
+      setTimeout(showSlides, 5000); // Change image every 5 seconds
+    }
+  </script>
+   
+</body>
+</html>   

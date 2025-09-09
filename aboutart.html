@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About the Art</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about famous artworks and artists.">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Montserrat', 'Roboto', Arial, sans-serif;
+      background-size: cover;
+      background-image: linear-gradient(rgba(30, 50, 53, 0.7), rgba(26, 23, 24, 0.7)), url(bwhanbla.jpg);
+      color: #f5f5f5;
+      margin: 0;
+      min-height: 100vh;
+    }
+    .nav {
+      background-color: rgba(30, 50, 53, 0.7);
+      color: #b9dcdf;
+      padding: 16px 0;
+      text-align: center;
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+      box-shadow: 0 2px 12px #00000022;
+    }
+    .nav a {
+      color: #e9dfe3;
+      text-decoration: none;
+      margin: 0 18px;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    .nav a:hover {
+      color: #f89595;
+      text-decoration: underline;
+    }
+    .about-art {
+      max-width: 900px;
+      margin: 48px auto 32px auto;
+      padding: 32px 24px;
+      background: rgba(20, 63, 61, 0.85);
+      border-radius: 18px;
+      box-shadow: 0 0 24px #021d24bd;
+    }
+    .about-art h1 {
+      text-align: center;
+      color: #e0b3c6;
+      font-size: 2.3rem;
+      margin-bottom: 24px;
+      letter-spacing: 2px;
+    }
+    /* Tabs */
+    .tabs {
+      overflow: hidden;
+      border-radius: 8px 8px 0 0;
+      background: #156654;
+      box-shadow: 0 2px 8px #00000022;
+      margin-bottom: 0;
+    }
+    .tab-button {
+      background: none;
+      float: left;
+      border: none;
+      outline: none;
+      cursor: pointer;
+      padding: 16px 28px;
+      font-size: 1.1rem;
+      color: #e0b3c6;
+      font-weight: 600;
+      transition: background 0.2s, color 0.2s;
+      border-bottom: 3px solid transparent;
+      letter-spacing: 1px;
+    }
+    .tab-button:hover {
+      background: #022517;
+      color: #f5f5f5;
+    }
+    .tab-button.active {
+      background: #1397a8;
+      color: #f5f5f5;
+      border-bottom: 3px solid #e0b3c6;
+    }
+    .tab-content {
+      display: none;
+      padding: 24px 18px;
+      background: rgba(44, 20, 32, 0.92);
+      border-radius: 0 0 8px 8px;
+      box-shadow: 0 2px 8px #00000022;
+      margin-bottom: 0;
+      animation: fadeIn 0.7s;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .tab-content.active {
+      display: block;
+    }
+    .tab-content h2 {
+      color: #e0b3c6;
+      margin-top: 0;
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+    }
+    .tab-content p {
+      color: #f5f5f5;
+      font-size: 1.08rem;
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+    .art-details {
+      margin-bottom: 18px;
+      padding-left: 10px;
+      border-left: 3px solid #e0b3c6;
+    }
+    .button {
+      background-color: #3b1119;
+      color: #e0b3c6;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 7px;
+      cursor: pointer;
+      text-align: center;
+      margin: 32px auto 0 auto;
+      display: block;
+      font-size: 1.1rem;
+      font-weight: bold;
+      transition: background 0.2s, color 0.2s;
+      box-shadow: 0 2px 8px #00000022;
+    }
+    .button:hover {
+      background-color: #e0b3c6;
+      color: #3b1119;
+    }
+    @media (max-width: 700px) {
+      .about-art {
+        padding: 16px 6px;
+      }
+      .tabs .tab-button {
+        padding: 12px 10px;
+        font-size: 1rem;
+      }
+      .tab-content {
+        padding: 12px 6px;
+      }
+      .about-art h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation menu -->
+  <div class="nav">
+    <a href="GalleryGo.html">Home</a>
+    <a href="aboutus.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="about-art">
+    <h1>About Art</h1>
+    <div class="tabs">
+      <button class="tab-button active" onclick="openTab(event, 'art1')">Art Piece 1</button>
+      <button class="tab-button" onclick="openTab(event, 'art2')">Art Piece 2</button>
+      <button class="tab-button" onclick="openTab(event, 'art3')">Art Piece 3</button>
+    </div>
+
+    <div id="art1" class="tab-content active">
+      <h2>Portrait of a Young Fisherwoman</h2>
+      <div class="art-details">
+        <p><strong>Artist:</strong> Edward Deanes</p>
+        <p><strong>Medium:</strong> Oil on canvas</p>
+        <p><strong>Sale Information:</strong><br>
+          Sold at auction for £300.00<br>
+          Estimate: £300 - £400<br>
+          Auction date: October 14, 2020<br>
+          Location: Guernsey, United Kingdom
+        </p>
+        <p><strong>Artist Biography:</strong><br>
+          Edward Deanes was a British artist active during the late 19th century. He exhibited his work at various institutions, including the Royal Academy, from 1860 to 1893.
+        </p>
+        <p><strong>Style and Period:</strong><br>
+          Victorian-era art, characterized by realistic and detailed depiction. Oil on canvas was a common medium during this period.
+        </p>
+        <p><strong>Subject Matter:</strong><br>
+          Depicts a young fisherwoman, representing working-class women in the 19th-century fishing industry. The subject's youth and occupation add vulnerability and resilience to the portrait.
+        </p>
+        <p><strong>Provenance:</strong><br>
+          Sold at auction in Guernsey, UK, possibly from a private collection or estate.
+        </p>
+      </div>
+    </div>
+
+    <div id="art2" class="tab-content">
+      <h2>Café Terrace at Night</h2>
+      <div class="art-details">
+        <p><strong>Artist:</strong> Vincent van Gogh</p>
+        <p><strong>Medium:</strong> Oil on canvas</p>
+        <p><strong>Year:</strong> 1888</p>
+        <p><strong>Subject:</strong><br>
+          Outdoor seating area of a café at night, illuminated by gas lamps.
+        </p>
+        <p><strong>Technique:</strong><br>
+          Vibrant colors and bold brushstrokes, notably avoiding black paint.
+        </p>
+        <p><strong>Significance:</strong><br>
+          First painting where Van Gogh depicted a starry sky, a theme revisited in later works.
+        </p>
+        <p><strong>Location:</strong><br>
+          Café Terrace on the Place du Forum in Arles, France.
+        </p>
+        <p><strong>Atmosphere:</strong><br>
+          Conveys warmth and community, contrasting with darker themes in other night scenes.
+        </p>
+      </div>
+    </div>
+
+    <div id="art3" class="tab-content">
+      <h2>Time Revealing Truth</h2>
+      <div class="art-details">
+        <p><strong>Artist:</strong> Sebastiano Ricci</p>
+        <p><strong>Medium:</strong> Oil on poplar wood</p>
+        <p><strong>Period:</strong> Baroque (1659-1734)</p>
+        <p><strong>Subject Matter:</strong><br>
+          Allegorical figure of Time unveiling Truth, symbolizing that truth will ultimately be revealed.
+        </p>
+        <p><strong>Composition:</strong><br>
+          Dynamic and dramatic, with figures soaring through the air. Chiaroscuro enhances drama.
+        </p>
+        <p><strong>Symbolism:</strong><br>
+          Envy and Deceit fall away, signifying their defeat in the face of truth.
+        </p>
+        <p><strong>Artistic Style:</strong><br>
+          Baroque period, emphasizing movement, emotion, and dramatic lighting.
+        </p>
+      </div>
+    </div>
+    <a href="gallery.html" class="button">View Full Gallery</a>
+  </div>
+
+  <script>
+    function openTab(event, tabName) {
+      var i, tabContent, tabButton;
+      tabContent = document.getElementsByClassName("tab-content");
+      for (i = 0; i < tabContent.length; i++) {
+        tabContent[i].style.display = "none";
+        tabContent[i].classList.remove("active");
+      }
+      tabButton = document.getElementsByClassName("tab-button");
+      for (i = 0; i < tabButton.length; i++) {
+        tabButton[i].classList.remove("active");
+      }
+      document.getElementById(tabName).style.display = "block";
+      document.getElementById(tabName).classList.add("active");
+      event.currentTarget.classList.add("active");
+    }
+  </script>
+</body>
+</html>

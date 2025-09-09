@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title> GalleryGo Gallery </title>
+  <style>
+    h1 {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+
+    body {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      background-size: cover;
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(mold.jpg);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .gallery img {
+      width: 300px;
+      height: 200px;
+      margin: 1%;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .gallery figcaption {
+      font-size: 14px;
+      color: #fff;
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 5px;
+      border-radius: 5px;
+    }
+
+    /* Button styles */
+    .button {
+      background-color: #3b1119;
+      color: #f9f8f8d7;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .button:hover {
+      background-color: #0c3c0e;
+    }
+
+    /* Navigation menu */
+    .nav {
+      background-color: #432828;
+      color: #fff;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-right: 20px;
+    }
+
+    .nav a:hover {
+      color: #ccc;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation menu -->
+  <div class="nav">
+    <a href="GalleryGo.html">Home</a>
+    <a href="aboutus.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <center>
+    <h1 class="heading-background">
+      <b>First Exhibit</b>
+    </h1>
+  </center>
+
+  <div class="gallery">
+    <figure>
+      <img src="heavy.jpg" alt="Image 1">
+      <figcaption>Image 1: A Young Fisherwoman by Jean-François Millet</figcaption>
+    </figure>
+    <figure>
+      <img src="gogh151.jpg" alt="Image 2">
+      <figcaption>Image 2: Cafe Terrace At Night by Van Gogh</figcaption>
+    </figure>
+    <figure>
+      <img src="goph1.webp" alt="Image 3">
+      <figcaption>Image 3: Time Revealing Truth by Sebastiano Ricci</figcaption>
+    </figure>
+  </div>
+  <!--Audio player-->
+  <audio autoplay loop>
+    <source src="bgaudio.mp3">
+  </audio>
+
+  <br><br>
+
+  <center>
+    <a href="aboutart.html" class="button"><b><i> ALL ABOUT THE ART</i></b></a>
+  </center>
+</body>
+</html>
